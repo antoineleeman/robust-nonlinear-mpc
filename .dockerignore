@@ -1,0 +1,6 @@
+.git
+build
+results
+*.gif
+*.png
+.venv
